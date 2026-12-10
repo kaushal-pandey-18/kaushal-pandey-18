@@ -151,8 +151,6 @@ A basic banking system supporting account operations and persistent data storage
 
 - **B.E. Computer Engineering** — IOE, Pulchowk Campus, Tribhuvan University · 2025–2029 (expected)
 - **Higher Secondary Education** — Kathmandu Model Secondary School · GPA 3.95/4.00
-- Former **Head Boy** during secondary school
-
 ---
 
 ## `05` / GitHub activity
@@ -172,7 +170,7 @@ A basic banking system supporting account operations and persistent data storage
 
 ## `06` / Outside the code
 
-I value curiosity, consistency, and learning by doing. I enjoy exploring how technology can solve everyday problems, collaborating with others, and improving a little with every project.
+I enjoy listening music, going out for a walk and watching movies and series.
 
 <div align="center">
 
