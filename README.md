@@ -159,12 +159,14 @@ A basic banking system supporting account operations and persistent data storage
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kaushal-pandey-18&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaushal-pandey-18&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Top languages" />
+<!-- This image is generated daily by the GitHub Actions workflow in .github/workflows/snake.yml -->
+![GitHub contribution snake](https://raw.githubusercontent.com/kaushal-pandey-18/kaushal-pandey-18/output/github-contribution-grid-snake-dark.svg)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kaushal-pandey-18&bg_color=0D1117&color=C9D1D9&line=2DD4BF&point=60A5FA&area=true&hide_border=true" width="98%" alt="Contribution activity graph" />
+[**View my GitHub contribution calendar →**](https://github.com/kaushal-pandey-18)
 
 </div>
+
+> The contribution animation is generated and hosted by this repository's GitHub Actions workflow, rather than a third-party graph server.
 
 ---
 
