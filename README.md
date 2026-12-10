@@ -1,187 +1,60 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:101827,50:172554,100:0F766E&text=KAUSHAL%20PANDEY&fontColor=F8FAFC&fontSize=52&fontAlignY=42&desc=COMPUTER%20ENGINEERING%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Kaushal Pandey banner" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/kaushalpandey18/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:kaushalpande67@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/kaushal-pandey-18"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<br/><br/>
-
-**I like turning ideas into working software.**  
-Currently studying Computer Engineering at **IOE, Pulchowk Campus, Nepal** — exploring the space between systems programming, web development, and AI.
-
-</div>
-
----
-
-## `01` / A little about me
-
-```text
-Name       Kaushal Pandey
-Based in   Kathmandu, Nepal
-Education  B.E. Computer Engineering — IOE, Pulchowk Campus
-Interests  Software engineering · Web development · AI · Problem solving
-```
-
-I'm building my foundation by learning concepts and applying them in projects. My journey started with C and C++, and has expanded into Python, JavaScript, React, and modern frontend tooling.
-
-- Currently strengthening: **React, Python, Git, and data structures & algorithms**
-- Enjoy working on: **practical applications, interactive interfaces, and logic-driven projects**
-- Curious about: **AI-powered software, APIs, computer networks, and system design**
-
----
-
-## `02` / Tech I work with
-
-<div align="center">
-
-| Languages | Frontend | Tools & other |
-|:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=c,cpp,python,js" alt="C, C++, Python, JavaScript" /> | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" alt="React, HTML, CSS, Tailwind" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino" alt="Git, GitHub, VS Code, Linux, Arduino" /> |
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:64748B,100:0F172A&height=220&section=header&text=Kaushal+Pandey&fontSize=56&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Tech+Enthusiast&descSize=18&descAlignY=56" alt="Kaushal Pandey banner" width="100%" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SFML-8CC445?style=flat-square&logoColor=white" alt="SFML"/>
-  <img src="https://img.shields.io/badge/JSON-111827?style=flat-square&logo=json&logoColor=white" alt="JSON"/>
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API"/>
-  <img src="https://img.shields.io/badge/LocalStorage-6B7280?style=flat-square" alt="LocalStorage"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=64748B&center=true&vCenter=true&width=600&lines=Building%20new%20things;Tech%20enthusiast;Always%20learning" alt="Typing SVG" />
 </p>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kaushal-pandey-18&label=PROFILE+VIEWS&color=64748B&style=flat-square" alt="Profile views" />
+</p>
 
-## `03` / Selected work
+<h2 align="center">About Me</h2>
 
-A few projects that represent what I've been learning and building.
+Computer Engineering undergraduate at IOE, Pulchowk Campus, with interests in software development, frontend
+engineering, and problem-solving. Experienced in building projects using C, C++, Python, JavaScript, and React.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+```python
+class Kaushal:
+    role = "Computer Engineer"
+    stack = ["C", "JavaScript", "C++", "Git", "GitHub", "React"]
 
-### 📈 NEPSE Portfolio Analytics
+    def say_hi(self):
+        print("Thanks for stopping by! 👋")
+```
 
-**C++ · SFML 3.x · Python · JSON**
+<h2 align="center">Tech Stack</h2>
 
-A desktop portfolio tool focused on the Nepal Stock Exchange. Covers multiple investment types, portfolio management, and market-data integration.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,js,cpp,git,github,react,html,css,tailwind,py,linux,nodejs,express,vscode,vercel,vite,bootstrap&perline=10" alt="Tech stack" />
+</p>
 
-[↗ View repository](https://github.com/kaushal-pandey-18/nepse-portfolio-tool)
+<h2 align="center">GitHub Stats</h2>
 
-</td>
-<td width="50%" valign="top">
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=kaushal-pandey-18&theme=dark&hide_border=true" alt="GitHub streak" />
+</p>
 
-### ⚛️ Todo List App
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=kaushal-pandey-18&theme=darkhub&no-frame=true&margin-w=6&row=1&column=7" alt="Trophies" />
+</p>
 
-**React · JavaScript · Tailwind CSS**
+<p align="center">
+  <img src="https://ghchart.rshah.org/79ff97/kaushal-pandey-18" alt="Contribution graph" width="100%" />
+</p>
 
-A task manager with LocalStorage persistence, custom checkboxes, task editing and deletion, completion toggles, and toast notifications.
+<h2 align="center">Featured Projects</h2>
 
-[↗ View repository](https://github.com/kaushal-pandey-18/todo-list-app)
+<p align="center">
+  <a href="https://github.com/kaushal-pandey-18/Conway-s-Game-of-Life" target="_blank"><img src="http://localhost:3000/api/pin?repo=kaushal-pandey-18/Conway-s-Game-of-Life&theme=dark&border=false" alt="Conway-s-Game-of-Life" /></a>
+  <a href="https://github.com/kaushal-pandey-18/todo-list-app" target="_blank"><img src="http://localhost:3000/api/pin?repo=kaushal-pandey-18/todo-list-app&theme=dark&border=false" alt="todo-list-app" /></a>
+  <a href="https://github.com/kaushal-pandey-18/nepse-portfolio-tool" target="_blank"><img src="http://localhost:3000/api/pin?repo=kaushal-pandey-18/nepse-portfolio-tool&theme=dark&border=false" alt="nepse-portfolio-tool" /></a>
+  <a href="https://github.com/kaushal-pandey-18/sudoku-solver" target="_blank"><img src="http://localhost:3000/api/pin?repo=kaushal-pandey-18/sudoku-solver&theme=dark&border=false" alt="sudoku-solver" /></a>
+</p>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<h2 align="center">Connect with me</h2>
 
-### 🧬 Conway's Game of Life
-
-**React · JavaScript · CSS**
-
-A browser-based implementation of the cellular automaton, exploring grid logic and generation-based patterns.
-
-[↗ View repository](https://github.com/kaushal-pandey-18/Conway-s-Game-of-Life)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎮 Tic-Tac-Toe
-
-**C**
-
-A console game with single-player and multiplayer modes, Normal and Impossible AI difficulty, and score tracking.
-
-[↗ View repository](https://github.com/kaushal-pandey-18/tic-tac-toe-c)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔢 Sudoku Solver
-
-**C · Recursion · Backtracking**
-
-A command-line solver for valid 9×9 Sudoku puzzles using recursive backtracking.
-
-[↗ View repository](https://github.com/kaushal-pandey-18/sudoku-solver)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏦 Bank Files Management System
-
-**C · File handling**
-
-A basic banking system supporting account operations and persistent data storage through files.
-
-[↗ View repository](https://github.com/kaushal-pandey-18/Bank-files-management-system)
-
-</td>
-</tr>
-</table>
-
----
-
-## `04` / Learning beyond the classroom
-
-**Recent certifications**
-
-| Course / credential | Issuer |
-|:--|:--|
-| Working with the OpenAI API | DataCamp |
-| Intermediate Python | DataCamp |
-| Intermediate Git | DataCamp |
-| Operating the Internet | SOI Asia |
-| Understanding the Internet | SOI Asia |
-| APIE e-Workshop | SOI Asia |
-
-**Education**
-
-- **B.E. Computer Engineering** — IOE, Pulchowk Campus, Tribhuvan University · 2025–2029 (expected)
-- **Higher Secondary Education** — Kathmandu Model Secondary School · GPA 3.95/4.00
----
-
-## `05` / GitHub activity
-
-<div align="center">
-
-<!-- This image is generated daily by the GitHub Actions workflow in .github/workflows/snake.yml -->
-![GitHub contribution snake](https://raw.githubusercontent.com/kaushal-pandey-18/kaushal-pandey-18/output/github-contribution-grid-snake-dark.svg)
-
-[**View my GitHub contribution calendar →**](https://github.com/kaushal-pandey-18)
-
-</div>
-
-
----
-
-## `06` / Outside the code
-
-I enjoy listening music, going out for a walk and watching movies and series.
-
-<div align="center">
-
-### Have an interesting idea or want to collaborate?
-
-<a href="mailto:kaushalpande67@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-Email%20me-2DD4BF?style=for-the-badge&logo=gmail&logoColor=111827" alt="Email Kaushal"/></a>
-<a href="https://www.linkedin.com/in/kaushalpandey18/"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-60A5FA?style=for-the-badge&logo=linkedin&logoColor=111827" alt="Connect on LinkedIn"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=kaushal-pandey-18&style=flat-square&color=0F766E&label=PROFILE+VIEWS" alt="Profile views"/>
-
-<sub>Designed with curiosity. Built one commit at a time.</sub>
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kaushalpandey18" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" hspace="3" vspace="3" /></a>
+  <a href="https://github.com/kaushal-pandey-18" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" hspace="3" vspace="3" /></a>
+  <a href="https://instagram.com/kaushal__pandey_" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" hspace="3" vspace="3" /></a>
+</p>
