@@ -164,7 +164,6 @@ A basic banking system supporting account operations and persistent data storage
 
 </div>
 
-> The contribution animation is generated and hosted by this repository's GitHub Actions workflow, rather than a third-party graph server.
 
 ---
 
